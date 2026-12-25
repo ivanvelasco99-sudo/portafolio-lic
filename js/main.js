@@ -1,6 +1,6 @@
 // Configuración centralizada: cambia solo el número aquí cuando esté listo
 const CONFIG = {
-  whatsappNumber: "5210000000000", // formato internacional sin + ni espacios
+  whatsappNumber: "522949498398", // formato internacional sin + ni espacios
   whatsappMessage:
     "Hola Erika, me gustaría solicitar orientación jurídica.",
 };
